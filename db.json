@@ -1,0 +1,11 @@
+{
+  "tareas": [
+    {
+      "id": "1",
+      "titulo": "Estudiar Vue 3",
+      "descripcion": "Repasar componentes, props y eventos.",
+      "completada": true
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
